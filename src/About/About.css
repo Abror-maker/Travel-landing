@@ -1,0 +1,29 @@
+.About-bg{
+   background: url(./About-bg.jpg);
+   background-position: center;
+   background-size: cover;
+   height: 95vh;
+   background-repeat: no-repeat;
+}
+.containers {
+background-color: rgba(0, 0, 0, 0.5);
+height: 95vh;
+}
+.about-title{
+    margin: 0;
+
+    font-size: 48px;
+    color: white;
+    font-family: monospace;
+    padding: 55px 0;
+}
+.about-text{
+    color: white;
+    font-size: 32px;
+    font-family: monospace;
+    font-weight: 100;
+}
+.width{
+    width: 80%;
+    margin: 0 auto;
+}

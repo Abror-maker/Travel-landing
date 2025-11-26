@@ -1,0 +1,19 @@
+body{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.artons{
+  background-color: #272727;
+  width: 100%;
+  color: white;
+  text-align: center;
+
+  font-size: 32px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  padding:25px 0 ;
+  /* margin: 0; */
+}
+.artons h1{
+  margin: 0;
+}
